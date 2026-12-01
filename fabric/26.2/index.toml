@@ -77,12 +77,12 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "7899070decff450aa716cfb0b3f924965fdad699c3dfbf971de9b05506a98c93"
+hash = "76f96e95c1a058426722ba2de87c92ed9f72c1f9244d7bac38d54fd2c9504300"
 metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "e96d40d68af2e7b8caf3ea4708baf07bbc43c20000a570550c09a7b908afb84b"
+hash = "0db9221e3c1fd05fb1f8b27efe83b2944549b95cf104d2dcf36e928c903fc096"
 metafile = true
 
 [[files]]
@@ -117,7 +117,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "ad84d8270b2a4bcbfdbc4b8a7776477e3a7885d3fcac47d30f4a68d1b50391d7"
+hash = "38bde04bbd5ad80c69d05359a22e9e07b34c0685e3d6948eb25c9a78503f0e73"
 metafile = true
 
 [[files]]
