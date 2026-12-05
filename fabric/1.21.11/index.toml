@@ -42,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "9b2f555af6113e68afb9109fe87de0c9ee65a43a85eba216a155dfdc2a71635c"
+hash = "62eeec52b31415da5a1cdb7cf6482ca430e93208986a900ca0e9adcc9a729e03"
 metafile = true
 
 [[files]]
