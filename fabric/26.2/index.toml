@@ -67,7 +67,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "78a4f61155aed3cd1cf34eb616aaa85845cbc4e02dec16755e618f0fd7dd6c99"
+hash = "5508ce7983f495f1b788d53bc67e117b0bba253af573f0ad3a125541c047346c"
 metafile = true
 
 [[files]]
@@ -107,12 +107,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "90ac02c8a818e5d1d0caeb04a8c87f659084d83167c22a580977fb44e68a897c"
+hash = "daa03731d464448eae984d98c29fdf7f7b6241de12c008af43f23146c6466e5b"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "8422fb6dcb659fb9c4e4a35e8349af31864ae5f5e3297c2620674bcefa880cfb"
+hash = "48c1d7ce464c5af885d2143c15ddf005aa4f0448ed2862fcd5af312700d9c798"
 metafile = true
 
 [[files]]

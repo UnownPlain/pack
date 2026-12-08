@@ -107,12 +107,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "67f5c02d0e74df85c9ec1a362254585b13df9bfb0076856513085f1ca366b3f6"
+hash = "f8c38a6c29b0843017e38de38e9d2cab40386bda2b9370e88ba31efcf1d504c6"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "0de9cb4923d8a6a06cd33600a26f554c2dc4a4559576c48fa792edc855a0adb0"
+hash = "0af93f4cee6018b3b1a13c33d0cd1b9b735bee8a4cb87ea3982d8940db0d014a"
 metafile = true
 
 [[files]]
