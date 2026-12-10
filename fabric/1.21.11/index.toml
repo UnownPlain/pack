@@ -92,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "5308df842aea1931472c3e537e5ac397722e48176dfdc1ea0465e58ac0ce8f88"
+hash = "0dae8a1b02209651acf04289d043e4f72802c86f1b57d1fbf0cb11ce365c6e72"
 metafile = true
 
 [[files]]
