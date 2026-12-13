@@ -7,7 +7,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "81992cfce98ecc582b108fdebaac5a5f64b0321f18c37b714eb7155df3cbd33d"
+hash = "c921465dd56428600ced807f1ed7957a7acd0f3d0fb926ce346f69b4bbf882f1"
 metafile = true
 
 [[files]]

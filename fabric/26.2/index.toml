@@ -7,7 +7,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "c4509b81bfcea1029f2bddeb4c4f3e1bf0d79e02589b5fbd4be64b8c9ecb7950"
+hash = "a3cacfa452b5169f9fdd42a19f5592d30c8186e50a7e2805b669572098a635e1"
 metafile = true
 
 [[files]]
@@ -42,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "aa034dcd930dbfac1d177ab5b6564e8d59eaa9d4e87a9259b7d8608de405fbb3"
+hash = "00c55a3d61afe70bde95f51727d19b265f29550946f9c35af0a3bf6f22706af3"
 metafile = true
 
 [[files]]
