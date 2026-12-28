@@ -1,16 +1,16 @@
 name = "MiniHUD"
-filename = "minihud-fabric-1.21.11-0.38.17.jar"
+filename = "minihud-fabric-1.21.11-0.38.18.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/UMxybHE8/versions/HIMPfNto/minihud-fabric-1.21.11-0.38.17.jar"
+url = "https://cdn.modrinth.com/data/UMxybHE8/versions/Fdh7D2xF/minihud-fabric-1.21.11-0.38.18.jar"
 hash-format = "sha512"
-hash = "2a1d71440d54fb4835d16e5d491d547e9349c76f5c397e7daebfdb318abadec6e1fa49e07228ad9aa39cd337556fab2a995f3c6a0a2b83b17ec5e34dd521d2ef"
+hash = "ae41ee26a1699be511e4ac62d400e8bb90173a3aa62da59ad3baaa7a122d49983127f4428f09e5435a42cf3db326f5f3f569d5690ba56c55560ac13a8ed24c15"
 
 [update]
 [update.modrinth]
 mod-id = "UMxybHE8"
-version = "HIMPfNto"
+version = "Fdh7D2xF"
 
 [option]
 optional = true
